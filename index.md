@@ -7,3 +7,8 @@
 <h6>Even Smaller one</h6>
 
 ![Image of cool cat](https://octodex.github.com/images/yaktocat.png)
+
+```javascript
+var myVar = "Daniele Sparks";
+```
+
