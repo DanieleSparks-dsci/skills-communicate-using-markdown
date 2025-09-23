@@ -12,3 +12,7 @@
 var myVar = "Daniele Sparks";
 ```
 
+- [ ] Finish this git steps
+- [ ] Read book
+- [ ] organize bins
+
