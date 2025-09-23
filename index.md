@@ -5,3 +5,5 @@
 <h2>Using smaller heading</h2>
 
 <h6>Even Smaller one</h6>
+
+![Image of cool cat](https://octodex.github.com/images/yaktocat.png)
